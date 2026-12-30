@@ -1,6 +1,6 @@
 {
   "name": "novi-discord-bot-template",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A clean, violet Discord bot starter template built with discord.js v14.",
   "main": "src/index.js",
   "type": "commonjs",
@@ -10,10 +10,18 @@
     "test": "node --test",
     "check": "node --check src/index.js && node --check src/deploy-commands.js"
   },
-  "keywords": ["discord", "discord-bot", "discord.js", "template", "open-source"],
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "discord.js",
+    "template",
+    "open-source"
+  ],
   "author": "Kian",
   "license": "MIT",
-  "engines": { "node": ">=18" },
+  "engines": {
+    "node": ">=18"
+  },
   "dependencies": {
     "discord.js": "^14.16.3",
     "dotenv": "^16.4.5"

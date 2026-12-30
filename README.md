@@ -9,11 +9,12 @@ This is a public starter template inspired by Novi. It is **not** the private No
 - Slash commands with a simple command loader
 - Clean violet embeds with a consistent footer
 - Built-in `/help` menu generated from your commands
-- `/ping`, `/userinfo`, and `/serverinfo`
+- `/ping`, `/userinfo`, `/serverinfo`, and `/avatar`
 - A tiny coin economy: `/balance`, `/daily`, and `/coinflip`
 - Crash-safe JSON storage (writes are atomic, so a restart mid-save won't corrupt your data)
 - Per-command cooldowns and friendly error handling
-- Tests and a GitHub Actions workflow included
+- `/roll` and `/remind` utility commands
+- Tests included (Node's built-in test runner)
 
 ## Quick start
 
@@ -23,7 +24,7 @@ You need [Node.js 18 or newer](https://nodejs.org/).
 2. Clone this repository and install dependencies:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/novi-discord-bot-template.git
+   git clone https://github.com/lxcifrrr/novi-discord-bot-template.git
    cd novi-discord-bot-template
    npm install
    ```
@@ -56,6 +57,9 @@ You need [Node.js 18 or newer](https://nodejs.org/).
 | `/balance` | Check your coin balance |
 | `/daily` | Claim your daily coins |
 | `/coinflip` | Flip a coin |
+| `/avatar` | View a member's avatar |
+| `/roll` | Roll a dice |
+| `/remind` | Set a reminder for yourself |
 
 ## Project structure
 
